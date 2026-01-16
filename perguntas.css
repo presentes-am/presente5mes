@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(
+    circle at top,
+    #1a1333 0%,
+    #0b0b0f 60%
+  );
+  color: #f2f2f2;
+}
+
+.container {
+  min-height: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.intro {
+  text-align: center;
+}
+
+.soft {
+  color: #7aa2f7;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: lowercase;
+  margin-bottom: 20px;
+}
+
+.intro h1 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.message {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.9;
+  color: #d6d6e0;
+}
+
+.form-area {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-area label {
+  font-size: 14px;
+  color: #b8b8c8;
+}
+
+textarea {
+  width: 100%;
+  min-height: 160px;
+  resize: none;
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1.6;
+  outline: none;
+  transition: border 0.3s ease, background 0.3s ease;
+}
+
+textarea::placeholder {
+  color: #9fa0b5;
+}
+
+textarea:focus {
+  border-color: rgba(122, 162, 247, 0.6);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+button {
+  align-self: flex-start;
+  padding: 14px 28px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  background: linear-gradient(
+    135deg,
+    #7aa2f7,
+    #4fd1a1
+  );
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.hint {
+  font-size: 12px;
+  color: #8f8fa3;
+}
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  color: #8f8fa3;
+}
+
+.back-button {
+  align-self: flex-start;
+  margin-bottom: 40px;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #9b7cff;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  opacity: 1;
+  transform: translateX(-4px);
+}

@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(160deg, #090a1a, #14162e, #1d2040);
+  color: #f2f2f2;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: auto;
+  padding: 90px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.header {
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin-top: 14px;
+  font-size: 1.1rem;
+  opacity: 0.75;
+  line-height: 1.7;
+}
+
+.intro {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 34px;
+  border-radius: 26px;
+  line-height: 1.9;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.4);
+}
+
+.intro p + p {
+  margin-top: 18px;
+}
+
+.grupo h2 {
+  margin-bottom: 24px;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #ffd1dc;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.07);
+  padding: 26px;
+  border-radius: 22px;
+  margin-bottom: 18px;
+  line-height: 1.85;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+}
+
+.card p {
+  font-size: 1.05rem;
+}
+
+.final {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  border-radius: 28px;
+  line-height: 1.9;
+}
+
+.final p + p {
+  margin-top: 18px;
+}
+
+.assinatura {
+  margin-top: 28px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffb6c1;
+}
+
+.back-button {
+  align-self: flex-start;
+  margin-bottom: 40px;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #9b7cff;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  opacity: 1;
+  transform: translateX(-4px);
+}

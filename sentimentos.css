@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to bottom, #0e0e12, #15151c);
+  color: #f1f1f1;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.8;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.intro h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.2rem;
+  margin-bottom: 16px;
+}
+
+.sub {
+  font-size: 1.1rem;
+  color: #cfcfd6;
+}
+
+.texto p {
+  margin-bottom: 28px;
+  font-size: 1.05rem;
+  color: #e5e5ea;
+}
+
+.texto p.final {
+  margin-top: 50px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.fim {
+  margin-top: 100px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #b8b8c2;
+} 
+
+.back-button {
+  align-self: flex-start;
+  margin-bottom: 40px;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #9b7cff;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  opacity: 1;
+  transform: translateX(-4px);
+}

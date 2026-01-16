@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(160deg, #0f1021, #1a1a2e, #16213e);
+  color: #f4f4f4;
+  position: relative;
+}
+
+.fundo {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.entrenos {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  margin: auto;
+  padding: 70px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.topo {
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.6rem;
+  font-weight: 600;
+}
+
+.sub {
+  margin-top: 10px;
+  font-size: 1.05rem;
+  opacity: 0.75;
+}
+
+h2 {
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #ffd1dc;
+}
+
+.bloco {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 26px;
+  border-radius: 20px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+  line-height: 1.8;
+}
+
+.bloco p {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+}
+
+.lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lista li::before {
+  content: "✦ ";
+  color: #ffb6c1;
+}
+
+.destaque {
+  font-weight: 500;
+  color: #ffe4ec;
+}
+
+.final {
+  text-align: center;
+}
+
+.assinatura {
+  margin-top: 20px;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #ffb6c1;
+}
+
+.back-button {
+  align-self: flex-start;
+  margin-bottom: 40px;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #9b7cff;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  opacity: 1;
+  transform: translateX(-4px);
+}

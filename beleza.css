@@ -1,0 +1,124 @@
+.beauty-container {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.beauty-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.beauty-header h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.beauty-header p {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #d6d6e0;
+}
+
+.beauty-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.beauty-card {
+  background: linear-gradient(
+    135deg,
+    rgba(91, 124, 250, 0.08),
+    rgba(79, 209, 161, 0.05)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.beauty-title {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 22px 26px;
+  text-align: left;
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.beauty-text {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 26px;
+  transition: max-height 0.5s ease, padding 0.5s ease;
+}
+
+.beauty-text p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #d6d6e0;
+  margin-bottom: 24px;
+}
+
+.beauty-card.active {
+  background: linear-gradient(
+    135deg,
+    rgba(91, 124, 250, 0.15),
+    rgba(79, 209, 161, 0.12)
+  );
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.beauty-card.active .beauty-text {
+  max-height: 1500px;
+  padding: 0 26px;
+}
+
+.beauty-footer {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.beauty-footer p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #8f8fa3;
+}
+
+@media (max-width: 600px) {
+  .beauty-header h1 {
+    font-size: 32px;
+  }
+
+  .beauty-title {
+    font-size: 16px;
+  }
+}
+
+.back-button {
+  align-self: flex-start;
+  margin-bottom: 40px;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #9b7cff;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  opacity: 1;
+  transform: translateX(-4px);
+}

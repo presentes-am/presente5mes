@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #1a1333 0%, #0b0b0f 60%);
+  color: #f2f2f2;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+.back-button {
+  align-self: flex-start;
+  margin-bottom: 40px;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #9b7cff;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  opacity: 1;
+  transform: translateX(-4px);
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.subtitle {
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+.intro h1 {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 3rem;
+}
+
+.bloco {
+  margin-bottom: 60px;
+}
+
+.bloco p {
+  margin-bottom: 20px;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  color: #e5e7eb;
+}
+
+.datas h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.data-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 18px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.data {
+  display: inline-block;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  opacity: 0.6;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.data-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.data-card p {
+  font-size: 0.95rem;
+}
+
+.destaque-data {
+  border: 2px solid rgba(255,255,255,0.3);
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.1),
+    rgba(255,255,255,0.02)
+  );
+}
+
+footer {
+  text-align: center;
+  opacity: 0.6;
+  font-size: 0.9rem;
+  margin-top: 60px;
+}

@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #1a1333 0%, #0b0b0f 60%);
+  color: #f2f2f2;
+}
+
+.container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.back-button {
+  align-self: flex-start;
+  margin-bottom: 40px;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #9b7cff;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  opacity: 1;
+  transform: translateX(-4px);
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.soft {
+  color: #7aa2f7;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.intro h1 {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.text-content {
+  display: flex;
+  justify-content: center;
+}
+
+.paper {
+  max-width: 680px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  padding: 40px 35px;
+  line-height: 1.9;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+}
+
+.paper p {
+  margin-bottom: 28px;
+  font-size: 16px;
+  color: #e0e0eb;
+}
+
+.paper p::selection {
+  background: rgba(122, 162, 247, 0.3);
+}
+
+footer {
+  margin-top: 50px;
+  text-align: center;
+  font-size: 13px;
+  color: #8f8fa3;
+}
